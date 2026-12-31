@@ -123,6 +123,25 @@
     });
   }
 
+  // Checkout and sign-up: WHMCS links only the terms next to the "I agree" box. Add the money-back
+  // and privacy pages, which SSLCOMMERZ asks for. Without this script the terms link still works.
+  document.querySelectorAll('input[name="accepttos"]').forEach(function (box) {
+    var label = box.closest('label') || box.parentNode;
+    var terms = label && label.querySelector('a[href]');
+    if (!terms || label.querySelector('[data-rh-policy]')) return;
+    var add = function (after, before, text, path) {
+      var a = document.createElement('a');
+      a.href = 'https://raishahost.com' + path;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.textContent = text;
+      a.setAttribute('data-rh-policy', '');
+      after.after(before, a);
+      return a;
+    };
+    add(add(terms, ', ', 'Money-Back Policy', '/money-back'), ' and ', 'Privacy Policy', '/privacy');
+  });
+
   // Scroll reveals: elements with .rv and the children of [data-stagger].
   if (reduce || !('IntersectionObserver' in window)) return;
   var items = document.querySelectorAll('.rv, [data-stagger]');

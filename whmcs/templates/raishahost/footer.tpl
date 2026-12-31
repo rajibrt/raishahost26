@@ -20,7 +20,13 @@
                     <p>Web hosting, servers, domains and design for clients around the world. Based in Bangladesh, in business since 2008.</p>
                     <p>
                         <a href="tel:+8801711380679">+880 1711-380679</a><br>
+                        <a href="mailto:info@raishahost.com">info@raishahost.com</a><br>
                         <a href="https://facebook.com/RaishaHost" target="_blank" rel="noopener">facebook.com/RaishaHost</a>
+                    </p>
+                    {* Same details as src/data/company.ts; keep both in step with the trade licence. *}
+                    <p>
+                        6/25, Palashpur, Dania, Kadamtali, Dhaka-1236, Bangladesh<br>
+                        Trade licence no.: TRAD/DSCC/025026/2026
                     </p>
                 </div>
                 <div>
@@ -174,7 +180,7 @@
 
     {include file="$template/includes/generate-password.tpl"}
 
-    <script src="{$WEB_ROOT}/templates/raishahost/js/rh.js?v={$versionHash}-rh71bd0d81" defer></script>
+    <script src="{$WEB_ROOT}/templates/raishahost/js/rh.js?v={$versionHash}-rhce33709a" defer></script>
 
     {$footeroutput}
 
