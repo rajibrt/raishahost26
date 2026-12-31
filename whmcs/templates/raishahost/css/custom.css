@@ -1123,3 +1123,114 @@ body.rh #order-standard_cart .domain-promo-box { background: var(--rh-panel) !im
 body.rh #order-standard_cart .domain-promo-box h3, body.rh #order-standard_cart .domain-promo-box h4 { color: var(--rh-strong) !important; }
 body.rh #order-standard_cart .domain-promo-box .text-warning { color: var(--rh-warn-t) !important; }
 body.rh #order-standard_cart .domain-promo-box i, body.rh #order-standard_cart .domain-promo-box .fa, body.rh #order-standard_cart .domain-promo-box .fas { color: var(--rh-sky) !important; }
+
+/* ======================================================================
+   Spacing pass (31 Dec 2026): room inside fields and boxes, one box instead of a box
+   inside a box, a gap between neighbouring boxes, and phone layouts.
+   ====================================================================== */
+
+/* fields: same height everywhere, text never against the border */
+body.rh #main-body .form-control:not(textarea):not([type='tel']), body.rh #main-body .custom-select { padding-left: 14px; }
+body.rh #main-body textarea, body.rh #main-body textarea.form-control { padding: 12px 14px; border-radius: 10px; line-height: 1.55; }
+body.rh #main-body .custom-select { padding-right: 30px; }
+body.rh #main-body .dataTables_filter input.form-control { padding-left: 45px; }
+/* fields with an icon inside (sign-up, checkout, promo code) */
+body.rh #main-body .prepend-icon .field { min-height: 44px; font-size: 15px; }
+body.rh #main-body .prepend-icon .field:not([type='tel']):not(textarea) { padding: 8px 14px 8px 44px; }
+body.rh #main-body .prepend-icon textarea.field { padding-left: 44px; }
+body.rh #main-body .prepend-icon .field-icon { width: 44px; height: 44px; margin: 0; line-height: 44px; text-align: center; }
+body.rh #main-body .prepend-icon .field-icon i { top: 0; line-height: 44px; }
+/* the homepage search has its own frame around the field */
+body.rh #main-body .rh-search input { padding-left: 12px; }
+
+/* small labels were under 12px */
+body.rh .badge, body.rh .label, body.rh .status, body.rh .rh-pill { font-size: 12px; }
+body.rh .markdown-editor-footer, body.rh .md-footer .small-font, body.rh .md-footer .markdown-save, body.rh #main-body .small-font { font-size: 12px; }
+
+/* client dashboard tiles: separate cards */
+body.rh .tiles > .row { margin: -6px; }
+body.rh .tiles > .row > div { padding: 6px; }
+body.rh .tiles .tile { height: 100%; border: 1px solid var(--rh-line); border-radius: var(--rh-r); }
+
+/* tables: the table's own wrapper drew a second box inside the first */
+body.rh .table-container .dataTables_wrapper { background: none; border: 0; border-radius: 0; padding: 0; }
+body.rh .table-container { padding: 16px; }
+body.rh .dataTables_wrapper .listtable { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+body.rh .dataTables_wrapper .pagination { flex-wrap: wrap; gap: 4px 0; }
+
+/* choose a domain: three separate cards, no box around them */
+body.rh #order-standard_cart .domain-selection-options { display: grid; gap: 14px; background: none; border: 0; border-radius: 0; }
+body.rh #order-standard_cart .domain-selection-options .option { margin: 0; padding: 16px 20px; min-width: 0; }
+body.rh #order-standard_cart .domain-selection-options .option > label { display: flex; align-items: center; gap: 12px; margin: 0; font-size: 15px; cursor: pointer; }
+body.rh #order-standard_cart .domain-selection-options .option > label > div { flex: none; margin: 0; }
+body.rh #order-standard_cart .domain-selection-options .domain-input-group { padding: 16px 0 4px; }
+body.rh #order-standard_cart .domain-selection-options .btn { margin-left: 0; }
+
+/* domain search box */
+body.rh #order-standard_cart textarea#message { padding: 12px 14px; border-radius: 10px; }
+body.rh #order-standard_cart .domain-checker-container .input-group-box { padding: 14px; }
+
+/* cart: configure, view cart, checkout */
+body.rh #order-standard_cart .field-container { padding: 18px 20px 4px; }
+body.rh #order-standard_cart .product-info { padding: 16px 20px; }
+body.rh #order-standard_cart .cc-input-container { padding: 18px 20px; }
+body.rh #order-standard_cart .already-registered { padding: 14px 18px; margin-bottom: 20px; }
+body.rh #order-standard_cart .marketing-email-optin { padding: 18px 20px; margin: 20px 0; border: 1px solid var(--rh-line); border-radius: 14px; }
+body.rh #order-standard_cart .marketing-email-optin h4 { margin-top: 0; }
+body.rh #order-standard_cart .account-select-container div.account { padding: 14px 18px; margin-bottom: 12px; }
+body.rh #order-standard_cart .addon-products .panel-price, body.rh #order-standard_cart .addon-products .panel-add { padding: 10px 14px; }
+body.rh #order-standard_cart .empty-cart { margin: -10px 0 16px; padding: 0; background: none; border: 0; text-align: right; }
+body.rh #order-standard_cart .view-cart-items .item, body.rh #order-standard_cart .view-cart-empty { padding: 16px; }
+body.rh #order-standard_cart .view-cart-tabs { overflow: hidden; }
+body.rh #order-standard_cart .view-cart-tabs .tab-content { border: 0; padding: 18px; }
+body.rh #order-standard_cart .view-cart-tabs .nav-tabs, body.rh #order-standard_cart .order-summary .total-due-today, body.rh #order-standard_cart .order-summary .bordered-totals { font-size: 13px; }
+body.rh #order-standard_cart .summary-container { padding: 16px 18px; font-size: 14px; }
+body.rh #order-standard_cart .summary-container .total-due-today span:not(.amt), body.rh #order-standard_cart .view-cart-tabs .nav-tabs .nav-link { font-size: 13px; }
+body.rh #order-standard_cart .order-summary { margin-bottom: 20px; }
+
+@media (max-width: 767.98px) {
+    /* 16px stops iPhones zooming in when a field is tapped */
+    body.rh #main-body .form-control, body.rh #main-body .custom-select, body.rh #main-body .field, body.rh #main-body textarea { font-size: 16px; }
+    body.rh #main-body .col-form-label.text-md-right, body.rh #main-body .col-form-label { text-align: left !important; padding-left: 15px; }
+    body.rh #order-standard_cart .domain-selection-options .option { padding: 14px 16px; }
+    body.rh #order-standard_cart .domain-selection-options .domains-row { margin: 0 0 10px; padding: 0; }
+    body.rh #order-standard_cart .domain-checker-container .input-group-box #btnCheckAvailability { position: static; width: 100%; margin: 10px 0; }
+    body.rh #order-standard_cart .domain-checker-container .col-10 { flex: 0 0 100%; max-width: 100%; margin-left: 0; }
+}
+@media (max-width: 400px) {
+    /* three prices side by side need the full row */
+    body.rh #order-standard_cart .domain-pricing .tld-row .row { margin: 0; }
+    body.rh #order-standard_cart .domain-pricing .tld-row .row > div, body.rh #order-standard_cart .domain-pricing .tld-pricing-header > div { padding-left: 4px; padding-right: 4px; font-size: 13px; }
+}
+
+/* every field has the same background (some sign-up fields stayed white) */
+body.rh #main-body .prepend-icon .field { background-color: var(--rh-bg) !important; color: var(--rh-strong); border: 1px solid var(--rh-line-2); border-radius: 10px; }
+/* domain search: one box, not a box inside a box */
+body.rh #order-standard_cart .domain-checker-container .input-group-box { background: none; border: 0; border-radius: 0; padding: 0; }
+body.rh #order-standard_cart .domain-checker-container .input-group-box textarea#message { width: 100%; padding-bottom: 56px; min-height: 150px; }
+/* cart list: the header and the list under it are one card */
+body.rh #order-standard_cart .view-cart-items-header { border: 1px solid var(--rh-line); border-bottom: 0; padding: 12px 16px; }
+body.rh #order-standard_cart .view-cart-items { border-radius: 0 0 14px 14px; }
+body.rh #order-standard_cart .view-cart-items .view-cart-empty { border: 0; }
+/* readable small text in the cart */
+body.rh #order-standard_cart .view-cart-items .cycle, body.rh #order-standard_cart .panel-addon, body.rh #order-standard_cart .panel-addon label, body.rh #order-standard_cart .panel-addon .panel-body,
+body.rh #order-standard_cart .panel-price, body.rh #order-standard_cart .panel-add, body.rh #order-standard_cart .product-pricing,
+body.rh #order-standard_cart .checkout-security-msg, body.rh #order-standard_cart .info-text-sm, body.rh #order-standard_cart p.small, body.rh #order-standard_cart .domain-promo-box p,
+body.rh #order-standard_cart .panel-body, body.rh #order-standard_cart .product-info p { font-size: 13px; }
+@media (max-width: 767.98px) {
+    body.rh #order-standard_cart .domain-checker-container .domain-checker-bg { padding: 16px; }
+    body.rh #order-standard_cart .domain-checker-container .input-group-box textarea#message, body.rh #order-standard_cart .domains-row textarea#message { padding-bottom: 12px; min-height: 170px; }
+    body.rh .domain-pricing .float-right, body.rh .domain-pricing .pull-right { float: none !important; margin-bottom: 14px; }
+}
+@media (max-width: 340px) {
+    body.rh #order-standard_cart .domain-pricing .tld-row .row > div, body.rh #order-standard_cart .domain-pricing .tld-row .row .col-md-8 { font-size: 12px; padding-left: 1px; padding-right: 1px; }
+}
+body.rh #order-standard_cart .view-cart-items .item, body.rh #order-standard_cart .view-cart-items .item-price, body.rh #order-standard_cart .view-cart-items .item-domain,
+body.rh #order-standard_cart .view-cart-items .upgrade-calc-msg, body.rh #order-standard_cart .view-cart-items .item .col-sm-7, body.rh #order-standard_cart .domains-row p { font-size: 13px; }
+@media (max-width: 767.98px) {
+    /* wide tables scroll inside their own card instead of running past its edge */
+    body.rh #main-body .card:has(table), body.rh #main-body .tab-content:has(table) { overflow-x: auto; }
+    /* currency menu under the category boxes: keep clear of the next card */
+    body.rh #order-standard_cart .sidebar-collapsed + .pull-right, body.rh #order-standard_cart .sidebar-collapsed .pull-right { margin-bottom: 16px; }
+    body.rh #order-standard_cart select[name='currency'] { margin-bottom: 16px; }
+}

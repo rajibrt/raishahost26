@@ -175,7 +175,7 @@ The single place to see what is done and what is left. Update it in the same com
 - `/services` shows the website price ranges by tier, payment terms, care plans and add-ons (English and Bangla).
 - Sitemap lists every route, including `/hosting`, `/vps`, `/domains`, `/work` and `/privacy`; the footer links to `/privacy`.
 
-- WHMCS theme (November 2026): `whmcs/templates/raishahost` (child of Nexus) and `raishahost_cart` order form, **live since 8 November 2026** (System Theme = RaishaHost, Order Form = RaishaHost Cart; the Linux Shared Hosting and VPS groups now use the system default order form instead of supreme_comparison / premium_comparison). Domain links (`cart.php?a=add&domain=register&query=name.com`, from the hero and raishahost.com) now fill WHMCS 9's AI search box and search at once (`raishahost_cart/domainregister.tpl`). Homepage shows every cPanel and VPS plan with live WHMCS prices, domain search, what's included and help links. Light mode default, dark mode button, currency switch (৳ BDT / $ USD) in the header for visitors and beside each plan group, hero with a "three steps" panel (most popular plan, live price). The Starter shared plan is hidden in WHMCS; BDT currency prefix is now `৳`.
+- WHMCS theme (November 2026): `whmcs/templates/raishahost` (child of Nexus) and `raishahost_cart` order form, **live since 8 November 2026** (System Theme = RaishaHost, Order Form = RaishaHost Cart; the Linux Shared Hosting and VPS groups now use the system default order form instead of supreme_comparison / premium_comparison). Domain links (`cart.php?a=add&domain=register&query=name.com`, from the hero and raishahost.com) now fill WHMCS 9's AI search box and search at once (`raishahost_cart/domainregister.tpl`). Homepage shows every cPanel and VPS plan with live WHMCS prices, domain search, what's included and help links. Light mode default, dark mode button, currency switch (৳ BDT / $ USD) in the header for visitors and beside each plan group, hero with a "three steps" panel (most popular plan, live price). The Starter shared plan is hidden in WHMCS; BDT currency prefix is now `৳`. Spacing pass live since 31 December 2026 (last block of `custom.css`): room inside fields and boxes, no box inside a box, gaps between cards, phone layouts. Logged-in client pages were checked only with sample content, not on the live site.
 
 ### Kept but no longer used
 
@@ -203,7 +203,7 @@ How it is built:
 
 ### Needs the owner
 
-- SSLCOMMERZ, still open (31 December 2026): real delivery times for hosting, VPS, domains and websites; the payment banner from SSLCOMMERZ; upload the new WHMCS theme zip (its `rh.js` adds the money-back and privacy links to the terms checkbox). "Enable TOS Acceptance" has been on in WHMCS since 31 December 2026, with the terms URL `https://raishahost.com/terms-conditions`.
+- SSLCOMMERZ, still open (31 December 2026): real delivery times for hosting, VPS, domains and websites; the payment banner from SSLCOMMERZ. Done: the WHMCS footer details and the three policy links beside the terms checkbox (`rh.js`) are live, and "Enable TOS Acceptance" has been on in WHMCS since 31 December 2026, with the terms URL `https://raishahost.com/terms-conditions`.
 - "Since 2008" is shown next to a trade licence that starts on 1 December 2026: keep the wording or change it?
 
 - WHMCS theme is live. Optional: set spotlight TLDs (Domain Pricing) so the hero shows .com/.net prices; delete the sample announcement "Thank you for choosing WHMCS!".

@@ -15,7 +15,7 @@
 <link href="{$WEB_ROOT}/assets/fonts/css/fontawesome-light.min.css" rel="stylesheet">
 <link href="{$WEB_ROOT}/assets/fonts/css/fontawesome-brands.min.css" rel="stylesheet">
 <link href="{$WEB_ROOT}/assets/fonts/css/fontawesome-duotone.min.css" rel="stylesheet">
-<link href="{$WEB_ROOT}/templates/raishahost/css/custom.css?v={$versionHash}-rh732774e0" rel="stylesheet">
+<link href="{$WEB_ROOT}/templates/raishahost/css/custom.css?v={$versionHash}-rh8f14f331" rel="stylesheet">
 
 <script>
     var csrfToken = '{$token}',
