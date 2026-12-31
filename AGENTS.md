@@ -203,7 +203,7 @@ How it is built:
 
 ### Needs the owner
 
-- SSLCOMMERZ, still open (31 December 2026): real delivery times for hosting, VPS, domains and websites; the payment banner from SSLCOMMERZ; in WHMCS, turn on "Enable TOS Acceptance" (General Settings, Ordering tab) with the terms URL `https://raishahost.com/terms-conditions`, then upload the new theme zip (its `rh.js` adds the money-back and privacy links to that checkbox).
+- SSLCOMMERZ, still open (31 December 2026): real delivery times for hosting, VPS, domains and websites; the payment banner from SSLCOMMERZ; upload the new WHMCS theme zip (its `rh.js` adds the money-back and privacy links to the terms checkbox). "Enable TOS Acceptance" has been on in WHMCS since 31 December 2026, with the terms URL `https://raishahost.com/terms-conditions`.
 - "Since 2008" is shown next to a trade licence that starts on 1 December 2026: keep the wording or change it?
 
 - WHMCS theme is live. Optional: set spotlight TLDs (Domain Pricing) so the hero shows .com/.net prices; delete the sample announcement "Thank you for choosing WHMCS!".
