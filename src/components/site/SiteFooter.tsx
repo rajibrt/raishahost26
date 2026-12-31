@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import { footerColumns } from './links'
+import { company } from '@/data/company'
 import { localPath, ui, type Lang } from '@/i18n'
 
 export default function SiteFooter({ lang = 'en' }: { lang?: Lang }) {
@@ -12,8 +13,11 @@ export default function SiteFooter({ lang = 'en' }: { lang?: Lang }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img className='logo' src='/brand/raishahost-logo-on-dark.svg' alt='RaishaHost' width={170} height={22} />
             <p>{t.footerTagline}</p>
+            <address style={{ fontStyle: 'normal' }}>{company.address[lang]}</address>
             <p>
-              <a href='tel:+8801878037803'>+880 1878-037803</a>
+              <a href='tel:+8801711380679'>+880 1711-380679</a>
+              <br />
+              <a href='mailto:info@raishahost.com'>info@raishahost.com</a>
               <br />
               <a href='https://facebook.com/RaishaHost' target='_blank' rel='noopener noreferrer'>
                 facebook.com/RaishaHost
@@ -41,6 +45,7 @@ export default function SiteFooter({ lang = 'en' }: { lang?: Lang }) {
         </div>
         <div className='legal'>
           <span>© {new Date().getFullYear()} RaishaHost. {t.rights}</span>
+          <span>{t.tradeLicense}: {company.tradeLicense}</span>
           <span>{t.footerBilling}</span>
         </div>
       </div>

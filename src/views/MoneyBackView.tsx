@@ -41,8 +41,8 @@ const t = {
       <>
         <p>
           Open a support ticket from the <a href={CLIENT_AREA_URL} target='_blank' rel='noopener noreferrer'>Client Area</a> or{' '}
-          <Link href={L('/contact')}>contact us</Link>, and tell us which service you want to cancel. We confirm the amount and process it as
-          quickly as we can.
+          <Link href={L('/contact')}>contact us</Link>, and tell us which service you want to cancel. We confirm the amount and send the
+          refund within 7 to 10 working days.
         </p>
         <p className='note'>Accounts closed for breaking our <Link href={L('/terms-conditions')}>terms</Link> are not refunded.</p>
       </>
@@ -84,8 +84,8 @@ const t = {
       <>
         <p>
           <a href={CLIENT_AREA_URL} target='_blank' rel='noopener noreferrer'>ক্লায়েন্ট এরিয়া</a> থেকে একটি সাপোর্ট টিকেট খুলুন অথবা{' '}
-          <Link href={L('/contact')}>আমাদের সাথে যোগাযোগ করুন</Link>, এবং কোন সার্ভিস বাতিল করতে চান জানান। আমরা পরিমাণ নিশ্চিত করে যত দ্রুত
-          সম্ভব রিফান্ড প্রক্রিয়া করব।
+          <Link href={L('/contact')}>আমাদের সাথে যোগাযোগ করুন</Link>, এবং কোন সার্ভিস বাতিল করতে চান জানান। আমরা পরিমাণ নিশ্চিত করে ৭ থেকে ১০
+          কর্মদিবসের মধ্যে টাকা ফেরত পাঠাব।
         </p>
         <p className='note'>আমাদের <Link href={L('/terms-conditions')}>শর্তাবলী</Link> ভাঙার কারণে বন্ধ হওয়া অ্যাকাউন্টে রিফান্ড দেওয়া হয় না।</p>
       </>

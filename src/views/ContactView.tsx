@@ -1,6 +1,7 @@
 import InnerPage from '@/components/site/InnerPage'
 import ContactForm from '@/components/site/ContactForm'
 import { CLIENT_AREA_URL } from '@/components/site/links'
+import { company } from '@/data/company'
 import { pageMeta, type Lang } from '@/i18n'
 
 const t = {
@@ -11,7 +12,8 @@ const t = {
     kicker: 'Contact',
     h1: <>Talk to <em className='sky'>a real person.</em></>,
     lede: 'Questions, a quote for a new website or help with your hosting: call, email or send a message. We usually reply within 2–4 hours during business hours.',
-    labels: ['Phone', 'Phone 2', 'Email', 'Facebook', 'Existing customers'],
+    labels: ['Phone', 'Email', 'Facebook', 'Existing customers'],
+    addressH: 'Registered address',
     ticket: 'Open a support ticket',
     hoursH: 'Business hours (Bangladesh time, GMT+6)',
     hours: 'General: 10 am – 8 pm · Accounts and billing: 9 am – 4 pm',
@@ -24,7 +26,8 @@ const t = {
     kicker: 'যোগাযোগ',
     h1: <>সরাসরি <em className='sky'>মানুষের সাথে কথা বলুন।</em></>,
     lede: 'প্রশ্ন, নতুন ওয়েবসাইটের কোটেশন বা হোস্টিংয়ে সাহায্য: কল করুন, ইমেইল করুন বা মেসেজ পাঠান। অফিস সময়ে আমরা সাধারণত ২–৪ ঘণ্টার মধ্যে উত্তর দিই।',
-    labels: ['ফোন', 'ফোন ২', 'ইমেইল', 'ফেসবুক', 'বর্তমান গ্রাহক'],
+    labels: ['ফোন', 'ইমেইল', 'ফেসবুক', 'বর্তমান গ্রাহক'],
+    addressH: 'নিবন্ধিত ঠিকানা',
     ticket: 'সাপোর্ট টিকেট খুলুন',
     hoursH: 'অফিস সময় (বাংলাদেশ সময়, GMT+6)',
     hours: 'সাধারণ: সকাল ১০টা – রাত ৮টা · অ্যাকাউন্ট ও বিলিং: সকাল ৯টা – বিকেল ৪টা',
@@ -37,7 +40,6 @@ export const contactMetadata = (lang: Lang) => pageMeta('/contact', lang, t[lang
 export default function ContactView({ lang }: { lang: Lang }) {
   const c = t[lang]
   const ways = [
-    { ic: '☎', value: '+880 1878-037803', href: 'tel:+8801878037803' },
     { ic: '☎', value: '+880 1711-380679', href: 'tel:+8801711380679' },
     { ic: '@', value: 'info@raishahost.com', href: 'mailto:info@raishahost.com' },
     { ic: 'f', value: 'facebook.com/RaishaHost', href: 'https://facebook.com/RaishaHost' },
@@ -70,6 +72,11 @@ export default function ContactView({ lang }: { lang: Lang }) {
               {c.hours}
               <br />
               {c.tickets}
+            </div>
+            <div className='note rv'>
+              <b style={{ color: '#fff' }}>{c.addressH}</b>
+              <br />
+              {company.legalName[lang]}, {company.address[lang]}
             </div>
           </div>
           <div className='rv'>

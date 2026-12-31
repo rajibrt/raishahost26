@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import InnerPage from '@/components/site/InnerPage'
+import { company } from '@/data/company'
 import { localPath, pageMeta, type Lang } from '@/i18n'
 
 const t = {
@@ -29,6 +30,10 @@ const t = {
       ['Safe by default', 'Free SSL on every hosting plan, so your site and your visitors are protected from day one.'],
       ['Fair refunds', 'Hosting comes with a 30-day money-back guarantee, with the conditions written in plain words.'],
     ],
+    detailsK: 'Company details',
+    detailsH: 'Who you are dealing with.',
+    details: ['Registered name', 'Owner and management', 'Registered address', 'Trade licence', 'Contact'],
+    ownerRole: 'Proprietor',
     bandH: 'Let’s work together.',
     bandP: 'Need hosting, a new website or both? Tell us about your project.',
     contact: 'Contact us',
@@ -60,6 +65,10 @@ const t = {
       ['শুরু থেকেই নিরাপদ', 'প্রতিটি হোস্টিং প্ল্যানে ফ্রি SSL, তাই প্রথম দিন থেকেই আপনার সাইট ও ভিজিটর সুরক্ষিত।'],
       ['ন্যায্য রিফান্ড', 'হোস্টিংয়ে ৩০ দিনের মানি-ব্যাক গ্যারান্টি, শর্তগুলো সহজ ভাষায় লেখা।'],
     ],
+    detailsK: 'প্রতিষ্ঠানের তথ্য',
+    detailsH: 'যাদের সাথে কাজ করছেন।',
+    details: ['নিবন্ধিত নাম', 'মালিক ও পরিচালনা', 'নিবন্ধিত ঠিকানা', 'ট্রেড লাইসেন্স', 'যোগাযোগ'],
+    ownerRole: 'স্বত্বাধিকারী',
     bandH: 'চলুন একসাথে কাজ করি।',
     bandP: 'হোস্টিং, নতুন ওয়েবসাইট, নাকি দুটোই দরকার? আপনার প্রজেক্টের কথা জানান।',
     contact: 'যোগাযোগ করুন',
@@ -72,6 +81,13 @@ export const aboutMetadata = (lang: Lang) => pageMeta('/about', lang, t[lang])
 export default function AboutView({ lang }: { lang: Lang }) {
   const c = t[lang]
   const L = (h: string) => localPath(h, lang)
+  const facts = [
+    company.legalName[lang],
+    `${company.owner[lang]}, ${c.ownerRole}`,
+    company.address[lang],
+    company.tradeLicense,
+    <><a href='tel:+8801711380679'>+880 1711-380679</a><br /><a href='mailto:info@raishahost.com'>info@raishahost.com</a></>,
+  ]
   return (
     <InnerPage lang={lang} kicker={c.kicker} title={c.h1} lede={c.lede}>
       <section className='sec tight gut'>
@@ -122,6 +138,23 @@ export default function AboutView({ lang }: { lang: Lang }) {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className='sec gut' id='company'>
+        <div className='in split'>
+          <div className='rv'>
+            <span className='k'>{c.detailsK}</span>
+            <h2 style={{ fontSize: 'clamp(30px, 4vw, 48px)', fontWeight: 800, marginTop: 10 }}>{c.detailsH}</h2>
+          </div>
+          <dl className='details rv'>
+            {facts.map((f, i) => (
+              <div key={c.details[i]}>
+                <dt>{c.details[i]}</dt>
+                <dd>{f}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 

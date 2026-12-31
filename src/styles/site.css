@@ -405,6 +405,12 @@ html.rh-lock { overflow: hidden; }
 .rh .prose p, .rh .prose li { color: var(--rh-text); font-size: 16px; line-height: 1.7; }
 .rh .prose ul, .rh .prose ol { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; }
 .rh .prose a { color: var(--rh-sky); }
+.rh .details { margin: 0; border-top: 1px solid var(--rh-line); }
+.rh .details > div { display: grid; grid-template-columns: minmax(0, 200px) minmax(0, 1fr); gap: 4px 24px; padding: 16px 0; border-bottom: 1px solid var(--rh-line); }
+.rh .details dt { color: var(--rh-text); font-size: 15px; }
+.rh .details dd { margin: 0; color: #fff; font-weight: 600; overflow-wrap: anywhere; }
+.rh .details a { color: inherit; }
+@media (max-width: 560px) { .rh .details > div { grid-template-columns: minmax(0, 1fr); } }
 .rh .note { border: 1px solid var(--rh-line); border-left: 3px solid var(--rh-sky); border-radius: 12px; background: var(--rh-panel); padding: 16px 18px; color: var(--rh-text); font-size: 15px; }
 
 /* reading progress bar (articles, policies) */

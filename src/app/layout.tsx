@@ -122,18 +122,15 @@ export default function RootLayout({
       'Web hosting and digital services company based in Bangladesh, serving clients worldwide',
     address: {
       '@type': 'PostalAddress',
+      streetAddress: '6/25, Palashpur, Dania, Kadamtali',
+      addressLocality: 'Dhaka',
+      postalCode: '1236',
       addressCountry: 'BD',
     },
     contactPoint: [
       {
         '@type': 'ContactPoint',
         telephone: '+880-1711-380679',
-        contactType: 'customer service',
-        availableLanguage: ['English', 'Bengali'],
-      },
-      {
-        '@type': 'ContactPoint',
-        telephone: '+880-1878037803',
         contactType: 'customer service',
         availableLanguage: ['English', 'Bengali'],
       },
