@@ -47,6 +47,8 @@ The public website of **RaishaHost** (https://raishahost.com): a web hosting com
 - **Money-back policy (30 days):** refunds the hosting fee for shared, VPS and reseller plans; request within 30 days of sign-up; once per client, first service only; account must be verified; domains, setup fees, payment-gateway fees, add-ons and design/development/SEO work are not refundable; free domain/SSL bundled with a plan is suspended on refund. Full text: `src/app/money-back/page.tsx`.
 - Other promises shown on the site: free SSL on every hosting plan, 99.9% uptime target, 24/7 support via tickets.
 - **No invented proof.** No fake testimonials, made-up client counts or ratings. Client names, logos and case studies only with the client's permission. The client websites on `/work` (`src/data/work.ts`) were supplied by the owner in November 2026 for the portfolio; do not add other clients without the owner's say-so. Describe each site plainly; do not invent results or figures for them.
+- **Company details** (registered name, owner, address, trade licence number) live only in `src/data/company.ts` and must match the trade licence; `whmcs/templates/raishahost/footer.tpl` repeats the address and licence number. Show the licence number alone, without the city corporation's name (owner, December 2026).
+- **SSLCOMMERZ checks the site** before it switches card payments on: address, contact and licence in the footer, About with company details, terms, privacy, refund policy with a time (7 to 10 working days), delivery times, payment banner in the footer, and a terms checkbox at checkout that links the terms, refund and privacy pages. Do not remove any of these.
 - Contact: phone **+880 1711-380679** (the only number to show, owner's instruction November 2026; the old +880 1878-037803 is retired), Facebook `facebook.com/RaishaHost` (see `src/app/layout.tsx` JSON-LD for the full list).
 
 ## 4. Brand
@@ -88,6 +90,7 @@ The public website of **RaishaHost** (https://raishahost.com): a web hosting com
 | `src/components/site/PageMotion.tsx`, `DocMotion.tsx`, `PolicyDoc.tsx` | Scroll motion for inner pages, reading progress and contents list, policy document layout |
 | `src/components/sections/`, `Navbar.tsx`, `Footer.tsx`, `*Content.tsx` in old routes | Old design, no longer used. Keep until the owner agrees to remove |
 | `src/data/plans.ts` | All plan prices and specs |
+| `src/data/company.ts` | Registered name, owner, address and trade licence number |
 | `src/data/work.ts`, `public/work/`, `scripts/shoot-work.mjs` | Portfolio: client sites by industry, their screenshots, and the script that takes them (headless Chrome) |
 | `design/prototypes/` | Every design version (v1–v6) with a README. **Never delete a version; add the next number** |
 | `whmcs/`, `scripts/build-whmcs-theme.mjs`, `scripts/check-whmcs-prices.mjs` | WHMCS theme for hosting.raishahost.com (child of Nexus, light mode with a dark-mode button) and its order form; see `whmcs/README.md` |
@@ -200,6 +203,9 @@ How it is built:
 
 ### Needs the owner
 
+- SSLCOMMERZ, still open (31 December 2026): real delivery times for hosting, VPS, domains and websites; the payment banner from SSLCOMMERZ; in WHMCS, turn on "Enable TOS Acceptance" (General Settings, Ordering tab) with the terms URL `https://raishahost.com/terms-conditions`, then upload the new theme zip (its `rh.js` adds the money-back and privacy links to that checkbox).
+- "Since 2008" is shown next to a trade licence that starts on 1 December 2026: keep the wording or change it?
+
 - WHMCS theme is live. Optional: set spotlight TLDs (Domain Pricing) so the hero shows .com/.net prices; delete the sample announcement "Thank you for choosing WHMCS!".
 
 - Confirm: "Renewal prices are shown before you pay" (homepage billing card) and payment methods offered (bKash, Nagad, bank, card?).
@@ -209,3 +215,7 @@ How it is built:
 - Review the new `/privacy` text before it goes live.
 - Client sites with a server problem (seen while taking screenshots, November 2026): **primefinancr.com.au** and **greenpeakbd.com** sometimes print `Warning: opendir(.../wp-content/mu-plugins): Failed to open directory: Permission denied` above the page. Fix on their hosting: give the `wp-content/mu-plugins` folder normal permissions (755, owned by the account user) or create it if missing, and turn off `display_errors` in PHP settings so warnings never show to visitors.
 - Business hours shown on the old contact page: still correct?
+
+## Jago policy publication — 2026-11-08
+Owner explicitly authorized publishing Jago privacy at https://raishahost.com/jago/privacy/ in the Jago app conversation. Isolated publish/jago-privacy worktree starts from current production main (25079fa), containing only this standalone policy route/document and this note. No pending redesign branch is merged. Policy source: Jago app res/raw/privacy_policy.txt; support info@raishahost.com. Route returns static HTML without website client scripts. Run lint/type/build and local HTTP checks before the owner-authorized main push.
+Policy is live with200; Cloudflare email obfuscation was detected in the delivered HTML. Page-local email_off comments keep the owner-approved public support email readable without injected decoding scripts; no zone-wide protection changes.
